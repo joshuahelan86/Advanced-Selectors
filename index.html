@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<head>
+    <title>
+Advanced Selectors
+    </title>
+</head>
+<style>
+   body {
+    text-align: center;
+    font-family: Arial;
+    background-color: #ffe293;
+    
+   } 
+
+   h1 {
+    color: rgb(255, 133, 32);
+    font-size: 75px !important;
+
+   }
+
+   h1 + p {
+    font-size: 45px;
+    color: rgb(255, 246, 204);
+    background-color: rgb(255, 133, 32);
+    padding: 10px;
+
+   }
+
+   ul {
+    text-align: center;
+   }
+
+   ul > li {
+    font-size: 24px;
+    color: rgb(255, 246, 204);
+    background-color: rgb(255, 133, 32);
+    padding: 10px;
+    margin: 5px;
+    border-radius: 10px;
+    list-style-type: none;
+   
+}
+
+ul li:nth-child(5) {
+    color: rgb(255, 133, 32);
+    background-color: rgb(255, 246, 204);
+    font-size: 32px;
+    border-radius: 10px;
+    font-weight: bold;
+
+}
+
+.desc {
+    font-size: 24px;
+    color: rgb(255, 133, 32);
+    background-color: rgb(255, 246, 204);
+    padding: 10px;
+    margin: 5px;
+    border-radius: 20px;
+}
+
+.desc::first-letter {
+    font-size: 200%;
+    color: rgb(253, 120, 31);
+   padding: 5px;
+    border-radius: 50%;
+    font-weight: bold;
+}
+
+a {
+    font-size: 24px;
+    color: rgb(255, 246, 204);
+    background-color: rgb(255, 133, 32);
+    padding: 10px;
+    margin: 50px;
+    border-radius: 8px;
+    text-decoration: none;
+    border: 2px solid white;
+
+}
+
+a:hover {
+    color: rgb(255, 133, 32);
+    background-color: rgb(255, 246, 204);
+    border: 2px solid white;
+}
+
+</style>
+<body>
+    <h1> My Food Menu Page </h1>
+    <p> Pick your favourite dish and order now! </p>
+    <ul>
+        <li> Pizza </li>
+        <li> Burger </li>
+        <li> Pasta </li>
+        <li> Tacos </li>
+        <li> Sandwich - Chef's Special! </li>
+        <li> Noodles </li>
+    </ul>
+     <br>
+    <br>
+
+    <p class="desc">
+        Every dish in this menu is made with love and care!
+    </p>
+
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+
+    <div class="links">
+        <a href="#">Order Online</a>
+        <a href="#">View Our Story</a>
+    </div>
+</body>
